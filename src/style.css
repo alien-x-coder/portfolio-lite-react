@@ -1,0 +1,43 @@
+*{
+    border:0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+.header{
+    color: white;
+    text-align: center;
+    background-color: black;
+
+    nav{
+        a{
+            text-decoration: none;
+            color: tomato;
+            margin-right: 5px;
+        }
+    }
+}
+
+.about-me{
+    h1{
+        text-align: center;
+    }
+
+    img{
+        height: 100px;
+        display: block;
+        margin: 0 auto;
+        border-radius: 50%;
+    }
+}
+
+.section{
+    hr{
+        margin: 20px 0;
+        color: hotpink;
+    }
+
+    h1{
+        text-align: center;
+    }
+}
